@@ -1,8 +1,5 @@
-![logo](https://github.com/Anushka7573/Readme/blob/main/Learning%20Programming.jpg)
 <p align="center">
-  <img src="./ai-ml-logo.gif"
-       width="600"
-       alt="AI ML Animated Logo">
+  <img src="./k-to-k-ai-ml-github-logo.svg" alt="K TO K AI & ML Logo" width="100%"/>
 </p>
 <h1 align="center">Hello👋, I'm Anushka Prajapati</h1>
 <h3 align="center">B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning and building meaningful technology.</h3>
