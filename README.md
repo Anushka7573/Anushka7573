@@ -1,18 +1,21 @@
 ![logo](https://github.com/Anushka7573/Readme/blob/main/Learning%20Programming.jpg)
 <h1 align="center">Hello👋, I'm Anushka Prajapati</h1>
-<h3 align="center">A passionate AI developer from India</h3>
+<h3 align="center">B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning and building meaningful technology.</h3>
 <img align="right" alt="coding" width="300" src="https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/4HRnE7Oeo35VSfO0Rn5fXrYNDFN3TIaJtyL7.png">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anushka7573&label=Profile%20views&color=0e75b6&style=flat" alt="anushka7573" /> </p>
+<h1>👩‍💻 About Me</h1>
 
-- 🌱 I’m currently learning **Bootstrap, Power BI**
+🎓 Pursuing B.Tech in Computer Science (AI & ML)
 
-- 👨‍💻 All of my projects are available at [file:///C:/Users/ANUSHKA%20PRAJAPATI/OneDrive/Desktop/P1/protfolio.html](file:///C:/Users/ANUSHKA%20PRAJAPATI/OneDrive/Desktop/P1/protfolio.html)
+💡 Interested in Artificial Intelligence and Machine Learning
 
-- 💬 Ask me about **Web Development**
+🐍 Learning and developing with Python
 
-- 📫 How to reach me **anushkaprajapati9898@gmail.com**
+🌱 Exploring Generative AI, LLMs and emerging technologies
 
-- ⚡ Fun fact **I am Interesting and Enjoy**
+🤝 Interested in Open Source and collaborative projects
+
+🚀 Always learning, building and improving
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
