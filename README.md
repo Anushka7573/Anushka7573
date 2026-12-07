@@ -1,4 +1,9 @@
 ![logo](https://github.com/Anushka7573/Readme/blob/main/Learning%20Programming.jpg)
+<p align="center">
+  <img src="./ai-ml-logo.gif"
+       width="600"
+       alt="AI ML Animated Logo">
+</p>
 <h1 align="center">Hello👋, I'm Anushka Prajapati</h1>
 <h3 align="center">B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning and building meaningful technology.</h3>
 <img align="right" alt="coding" width="300" src="https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/4HRnE7Oeo35VSfO0Rn5fXrYNDFN3TIaJtyL7.png">
