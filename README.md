@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./k-to-k-ai-ml-github-logo.svg" alt="K TO K AI & ML Logo" width="100%"/>
+  <img src="./k-to-k-ai-ml-github-logo.png" alt="K TO K AI & ML Logo" width="100%"/>
 </p>
 <h1 align="center">Hello👋, I'm Anushka Prajapati</h1>
 <h3 align="center">B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning and building meaningful technology.</h3>
