@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Anushka7573/Anushka7573/main/K-to-K-AI-ML-Logo.svg" width="100%" alt="K TO K AI & ML Centre"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Anushka7573/Anushka7573/main/K-to-K-AI-ML-Logo.svg" width="100%" height="20%" alt="K TO K AI & ML Centre"/></p>
 <h1 align="center">Hello👋, I'm Anushka Prajapati</h1>
 <h3 align="center">B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning and building meaningful technology.</h3>
 <img align="right" alt="coding" width="300" src="https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/4HRnE7Oeo35VSfO0Rn5fXrYNDFN3TIaJtyL7.png">
